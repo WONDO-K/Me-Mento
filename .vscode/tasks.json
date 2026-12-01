@@ -53,7 +53,7 @@
       "command": "/bin/zsh",
       "args": [
         "-c",
-        "jdk=$(/usr/libexec/java_home -F -v 21 2>/dev/null) || jdk=/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home; if [[ ! -x \"$jdk/bin/javac\" ]]; then print -u2 'JDK 21이 필요합니다. 설치 방법은 README.md를 확인하세요.'; exit 1; fi; export JAVA_HOME=\"$jdk\"; exec ./gradlew bootRun"
+        "jdk=$(/usr/libexec/java_home -F -v 21 2>/dev/null) || jdk=/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home; if [[ ! -x \"$jdk/bin/javac\" ]]; then print -u2 'JDK 21이 필요합니다. 설치 방법은 SETTINGS.md를 확인하세요.'; exit 1; fi; export JAVA_HOME=\"$jdk\"; exec ./gradlew bootRun"
       ],
       "options": {
         "cwd": "${workspaceFolder}/backend"
