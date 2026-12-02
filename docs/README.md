@@ -13,6 +13,7 @@
 | [UX 스토리보드](ux-storyboard.md) | 사용자 행동, 화면 상태, 사용성 검토 과제 |
 | [iPad 필기 프로토타입 구현 계획](superpowers/plans/2026-11-25-ipad-ink-prototype.md) | 제품 V0의 작업 순서, 빌드 명령, 실기기 검증표 |
 | [개인정보처리방침 초안](privacy-policy.md) | V1의 데이터 처리와 공개·삭제 안내, 출시 전 확정 항목 |
+| [구현 태스크 1차 분담안](implementation-task-allocation.md) | Kim·Choi의 V0~V1 임시 담당, 인수 기준, 재분담 조건 |
 
 ## 보관 버전
 
