@@ -14,6 +14,7 @@
 | [iPad 필기 프로토타입 구현 계획](superpowers/plans/2026-11-25-ipad-ink-prototype.md) | 제품 V0의 작업 순서, 빌드 명령, 실기기 검증표 |
 | [개인정보처리방침 초안](privacy-policy.md) | V1의 데이터 처리와 공개·삭제 안내, 출시 전 확정 항목 |
 | [구현 태스크 1차 분담안](implementation-task-allocation.md) | Kim·Choi의 V0~V1 임시 담당, 인수 기준, 재분담 조건 |
+| [Codex·Claude 사용량과 비용 추정](ai-usage-estimate.md) | Kim·Choi 2인 예상 토큰, 구독 비용과 역할 분담, 실측 기준 |
 
 ## 보관 버전
 
