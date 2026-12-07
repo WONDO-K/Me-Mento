@@ -52,7 +52,7 @@ hermes doctor
 xcodebuild -version
 ```
 
-4. Me-Mento 저장소 루트에서 `hermes`를 연다. 첫 요청은 파일 수정 없이 `docs/implementation-task-allocation.md`에서 A-04의 담당자와 완료 기준을 찾아 설명하는 것으로 시작한다. 사용한 공급자가 의도한 구독 경로인지 확인한다. 자동 승인과 외부 메시징 게이트웨이는 초기 실험에서 활성화하지 않는다.
+4. Me-Mento 저장소 루트에서 `hermes`를 연다. 첫 요청은 파일 수정 없이 `docs/implementation-task-allocation.md`에서 A-04의 담당자와 완료 기준을 찾아 설명하는 것으로 시작한다. 사용한 공급자가 의도한 구독 경로인지 확인한다. 첫 로컬 실행에서는 자동 승인 없이 시작한다. 로컬 실행을 확인한 뒤 아래의 Discord 연동을 검토한다.
 
 ### 3.2 공식 코딩 CLI에 별도 로그인
 
@@ -119,3 +119,25 @@ omh setup
 - Mac 자동 테스트가 통과하면 실기기 체크리스트와 대상 커밋을 넘긴다. 사람의 회신과 단계를 연결할 수 없는 구성에서는 PR 확인란에 기록하고 다음 Hermes 세션에 결과를 전달한다.
 
 첫 2주 동안 사람이 다시 지시한 횟수, 실패 후 재작업 시간, 채택한 검토 의견, 실제 추가 과금을 기록한다. OMH를 더 붙일지는 이 기록으로 판단한다.
+
+
+## 6. Discord 알림과 Hermes 작업 요청
+
+팀 메신저는 **Discord**를 사용한다. GitHub 이벤트 알림과 Hermes 작업 요청은 다음 채널을 기본으로 한다. 채널 이름은 제안이다.
+
+| 채널 | 발신자 | 용도 |
+|---|---|---|
+| `#git-updates` | GitHub 웹훅 | 원격 푸시와 PR 이벤트를 즉시 알린다. 작업 인계에 필요한 PR 상태와 `main` 반영을 우선한다. |
+| `#hermes` | Hermes Discord 봇 | Kim·Choi가 태스크 진행 상황, 테스트 실패 요약, 다음 작업의 선행 조건을 요청한다. |
+
+### GitHub 알림 연결
+
+1. Discord에서 알림 채널에 웹훅을 만들고 GitHub 호환 엔드포인트를 사용한다. GitHub 저장소의 **Settings → Webhooks**에서 Discord 웹훅 URL 끝에 `/github`를 붙이고 콘텐츠 유형을 `application/json`으로 설정한다. [Discord 웹훅 문서](https://docs.discord.com/developers/resources/webhook#execute-githubcompatible-webhook) · [GitHub 웹훅 설정](https://docs.github.com/en/webhooks/using-webhooks/creating-webhooks)
+2. 처음에는 **Pull requests** 이벤트를 켜고 시험 PR로 전달을 확인한다. 푸시도 보고 싶으면 **Pushes**를 추가한다. 작업 브랜치까지 알림이 많아지면 GitHub Actions에서 `main`이나 인계 대상 브랜치만 필터링하는 방법을 검토한다. 동료 PC에서 커밋만 한 상태는 GitHub 이벤트가 발생하지 않는다.
+3. GitHub의 최근 전송 결과와 Discord 메시지를 확인한다. 이 경로는 AI를 호출하지 않으며 Hermes가 꺼져 있어도 작동한다. 웹훅 URL은 자격 증명처럼 관리하고 저장소나 채팅에 붙여 넣지 않는다.
+
+### Hermes 봇 연결
+
+로컬 Hermes 실행을 확인한 뒤 Discord 앱과 봇을 만들고 `hermes gateway setup`으로 연결한다. 처음에는 Kim·Choi와 작업 요청 채널로 범위를 제한하고, 상태 조회 요청부터 확인한다. Xcode 실행이 필요하면 Gateway가 동작하는 환경에서 Mac의 Xcode에 접근할 수 있어야 한다. [Hermes Discord 설정](https://github.com/NousResearch/hermes-agent/blob/HEAD/website/docs/user-guide/messaging/discord.md)
+
+예를 들어 Choi의 A-04 PR 알림을 본 Kim은 `#hermes`에서 “A-04의 변경이 A-05 통합에 미치는 영향과 아직 실행하지 않은 테스트를 정리해줘”라고 요청할 수 있다. 자동 검증을 요청해도 iPad 실기기 결과는 사람이 확인하는 기존 절차를 따른다.
