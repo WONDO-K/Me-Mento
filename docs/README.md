@@ -16,6 +16,7 @@
 | [구현 태스크 1차 분담안](implementation-task-allocation.md) | Kim·Choi의 V0~V1 임시 담당, 인수 기준, 재분담 조건 |
 | [Codex·Claude 사용량과 비용 추정](ai-usage-estimate.md) | Kim·Choi 2인 예상 토큰, 구독 비용과 역할 분담, 실측 기준 |
 | [Codex·Claude 오케스트레이션 운영안](ai-orchestration.md) | V0 작업 순서, 구현·검토 인계, 사람의 반영 승인과 자동화 범위 |
+| [Hermes Agent 설정 및 운영 가이드](hermes-agent-guide.md) | 채택 이유, Mac 설치, 계정·과금 경로, V0 작업과 iPad 검증 인계 |
 
 ## 보관 버전
 

@@ -4,6 +4,8 @@
 
 [사용량과 비용 추정](ai-usage-estimate.md) · [구현 태스크 1차 분담안](implementation-task-allocation.md) · [V0 필기 구현 계획](superpowers/plans/2026-11-25-ipad-ink-prototype.md)
 
+Hermes Agent의 현재 설정과 작업 총괄 흐름은 [Hermes Agent 설정 및 운영 가이드](hermes-agent-guide.md)를 따른다. 아래 인계 규칙은 Hermes에 위임할 때와 두 사람이 직접 진행할 때 모두 적용한다.
+
 ## 1. 초기 운영 방식
 
 **태스크 주담당자가 Codex로 구현하고, 중요한 변경은 교차 검토자가 Claude로 검토한다. 최종 반영과 단계 판정은 사람이 맡는다.**
