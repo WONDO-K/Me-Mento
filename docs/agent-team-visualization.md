@@ -11,7 +11,7 @@
 | 확인할 내용 | 기준 |
 |---|---|
 | 개인의 코딩 세션이 지금 파일을 읽는지, 수정하는지, 응답을 기다리는지 | 로컬에서 실행 중인 Claude Code·Codex 세션을 지원하는 시각화 도구 |
-| Hermes가 어떤 하위 작업을 진행하고 어떤 선행 작업에서 멈췄는지 | Hermes 또는 OMH의 작업 그래프와 실행 기록 |
+| Hermes가 어떤 하위 작업을 진행하고 어떤 선행 작업에서 멈췄는지 | Orca의 Hermes 채팅에서 호출·결과 확인. 개별 작업과 선행 관계는 OMH 작업 그래프나 실행 기록 확인. [Orca 연동 안내](https://orca.dev/docs/agents/hermes) |
 | Kim과 Choi가 함께 확인할 작업 상태 | GitHub PR의 기준 커밋·테스트 결과와 Discord 알림 |
 | 실제 완료 여부 | Xcode와 XCTest 결과, 사람이 기록한 iPad 실기기 결과 |
 

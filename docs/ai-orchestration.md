@@ -4,7 +4,7 @@
 
 [사용량과 비용 추정](ai-usage-estimate.md) · [구현 태스크 1차 분담안](implementation-task-allocation.md) · [V0 필기 구현 계획](superpowers/plans/2026-11-25-ipad-ink-prototype.md)
 
-Hermes Agent의 현재 설정과 작업 총괄 흐름은 [Hermes Agent 설정 및 운영 가이드](hermes-agent-guide.md)를 따른다. 아래 인계 규칙은 Hermes에 위임할 때와 두 사람이 직접 진행할 때 모두 적용한다.
+**Orca에서 Hermes를 작업 총괄로 실행한다.** Orca는 세션과 작업 폴더를 관리하고, Hermes는 작업을 분배하고 후속 검증을 이어간다. 설치와 첫 실행은 [Hermes Agent 설정 및 운영 가이드](hermes-agent-guide.md#32-orca에서-hermes-채팅-열기)를 따른다. 아래 인계 규칙은 Hermes에 위임할 때와 두 사람이 직접 진행할 때 모두 적용한다.
 
 ## 1. 초기 운영 방식
 
