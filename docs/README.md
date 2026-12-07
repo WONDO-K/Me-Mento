@@ -17,6 +17,7 @@
 | [Codex·Claude 사용량과 비용 추정](ai-usage-estimate.md) | Kim·Choi 2인 예상 토큰, 구독 비용과 역할 분담, 실측 기준 |
 | [Codex·Claude 오케스트레이션 운영안](ai-orchestration.md) | V0 작업 순서, 구현·검토 인계, 사람의 반영 승인과 자동화 범위 |
 | [Hermes Agent 설정 및 운영 가이드](hermes-agent-guide.md) | 채택 이유, Mac 설치, 계정·과금 경로, V0 작업과 iPad 검증 인계 |
+| [에이전트 팀 시각화 검토](agent-team-visualization.md) | Xcode·VS Code 병행, 브라우저와 독립 앱 후보, 자체 시각화 라이브러리 |
 
 ## 보관 버전
 
