@@ -1,0 +1,7 @@
+{
+  "recommendations": [
+    "swiftlang.swift-vscode",
+    "jetbrains.kotlin-server",
+    "vscjava.vscode-gradle"
+  ]
+}

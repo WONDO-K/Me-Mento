@@ -1,0 +1,42 @@
+# macOS
+.DS_Store
+
+# Xcode: 빌드 산출물과 개인 설정
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Gradle·Kotlin (backend)
+.gradle/
+.kotlin/
+/backend/build/
+/backend/bin/
+
+# 편집기
+.idea/
+*.iml
+*.swp
+*~
+
+# 에이전트 도구의 로컬 상태 (프로젝트 범위 설치 시 생성, 공유하지 않음)
+.omh/
+.hermes/
+
+# 서명 인증서와 프로비저닝 프로파일
+*.p12
+*.cer
+*.mobileprovision
+
+# 로컬 환경 변수와 비밀값
+.env
+.env.*
+*.local
