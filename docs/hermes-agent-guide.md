@@ -1,6 +1,8 @@
 # Me-mento Hermes Agent 설정 및 운영 가이드
 
-현재 작업본 · 2026-12-08 · Kim·Choi · V0 적용
+검토 자료 · 2026-12-08 · Kim·Choi
+
+**도입 보류.** 아래는 Orca·Hermes 검토를 재개할 때 참고할 구성이다. 현재 팀 작업은 [Codex·Claude 운영안](ai-orchestration.md)을 따른다.
 
 [태스크 분담안](implementation-task-allocation.md) · [기존 오케스트레이션 운영안](ai-orchestration.md) · [구독 예산과 사용량](ai-usage-estimate.md) · [V0 구현 및 실기기 체크리스트](superpowers/plans/2026-11-25-ipad-ink-prototype.md)
 

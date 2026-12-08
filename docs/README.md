@@ -2,22 +2,36 @@
 
 현재 작업본은 아래 경로에서 편집한다. **최근에 확정해 보관한 문서 묶음은 [v0.2](versions/v0.2/README.md)**다. 이전 버전과 변경 이유는 [문서 변경 이력](CHANGELOG.md)에서 확인한다.
 
-## 현재 문서
+## 문서 읽는 순서
 
-| 문서 | 판단할 때 사용할 내용 |
-|---|---|
-| [개발 로드맵 및 우선순위표](development-roadmap.md) | 제품 V0~V4, P0~P3, 후속 후보의 의존성과 착수 조건 |
-| [제품 기획서](product-plan.md) | 사용자와 사용 흐름, 제품 정책, 출시 요구사항 |
-| [구현 명세서](implementation-spec.md) | 상태, 데이터, 권한, 실패·재시도, 인수 시나리오 |
-| [프로젝트 출범 계획서](project-kickoff.md) | M0~M6 검증 순서, 파일럿, 출시 판단 기준 |
-| [UX 스토리보드](ux-storyboard.md) | 사용자 행동, 화면 상태, 사용성 검토 과제 |
-| [iPad 필기 프로토타입 구현 계획](superpowers/plans/2026-11-25-ipad-ink-prototype.md) | 제품 V0의 작업 순서, 빌드 명령, 실기기 검증표 |
-| [개인정보처리방침 초안](privacy-policy.md) | V1의 데이터 처리와 공개·삭제 안내, 출시 전 확정 항목 |
-| [구현 태스크 1차 분담안](implementation-task-allocation.md) | Kim·Choi의 V0~V1 임시 담당, 인수 기준, 재분담 조건 |
-| [Codex·Claude 사용량과 비용 추정](ai-usage-estimate.md) | Kim·Choi 2인 예상 토큰, 구독 비용과 역할 분담, 실측 기준 |
-| [Codex·Claude 오케스트레이션 운영안](ai-orchestration.md) | V0 작업 순서, 구현·검토 인계, 사람의 반영 승인과 자동화 범위 |
-| [Hermes Agent 설정 및 운영 가이드](hermes-agent-guide.md) | 채택 이유, Mac 설치, 계정·과금 경로, V0 작업과 iPad 검증 인계 |
-| [에이전트 팀 시각화 검토](agent-team-visualization.md) | Xcode·VS Code 병행, 브라우저와 독립 앱 후보, 자체 시각화 라이브러리 |
+### 프로젝트 이해와 구현 준비
+
+| 순서 | 문서 | 읽고 나면 알 수 있는 것 |
+|---:|---|---|
+| 01 | [제품 기획서](product-plan.md) | 누구를 위해 어떤 문제를 해결하고, 첫 배포에서 무엇을 제공하는가 |
+| 02 | [개발 로드맵 및 우선순위표](development-roadmap.md) | V0~V4에서 무엇을 먼저 만들고, 후속 기능은 언제 검토하는가 |
+| 03 | [UX 스토리보드](ux-storyboard.md) | 사용자가 어떤 화면을 거쳐 필기하고, 공개 노트를 복사하는가 |
+| 04 | [구현 명세서](implementation-spec.md) | 화면과 데이터가 어떻게 동작하며, 무엇을 테스트해야 하는가 |
+| 05 | [프로젝트 출범 계획서](project-kickoff.md) | M0~M6를 어떻게 검증하고, 다음 단계로 넘어가는 조건은 무엇인가 |
+| 06 | [iPad 필기 프로토타입 구현 계획](superpowers/plans/2026-11-25-ipad-ink-prototype.md) | V0에서 바로 만들 작업과 실기기에서 확인할 항목은 무엇인가 |
+| 07 | [구현 태스크 1차 분담안](implementation-task-allocation.md) | Kim·Choi가 무엇을 맡고, 언제 병행하고 서로 검토하는가 |
+
+**V0 구현을 바로 시작할 때는 06 → 07** 순서로 보고, 완료 판정은 05를 확인한다.
+
+### 협업과 출시 준비
+
+| 순서 | 문서 | 확인 시점 |
+|---:|---|---|
+| 08 | [Codex·Claude 오케스트레이션 운영안](ai-orchestration.md) | 작업 인계 전에 설계·구현·검토 방식과 사람의 승인 범위를 확인한다. |
+| 09 | [Codex·Claude 사용량과 비용 추정](ai-usage-estimate.md) | 구독 비용과 사용량을 비교하거나 실제 병목을 기록할 때 본다. |
+| 10 | [개인정보처리방침 초안](privacy-policy.md) | 로그인·저장·공유 설계와 출시 준비 중 실제 처리 항목을 대조한다. |
+
+### 도구 검토 자료
+
+| 순서 | 문서 | 상태 |
+|---:|---|---|
+| 11 | [Hermes Agent 설정 및 운영 가이드](hermes-agent-guide.md) | **도입 보류.** Orca·Hermes·OMH 검토를 재개할 때 설정과 실행 흐름을 확인한다. |
+| 12 | [에이전트 팀 시각화 검토](agent-team-visualization.md) | 개인 Mac에서 에이전트 동작을 보고 싶을 때 참고한다. |
 
 ## 보관 버전
 
