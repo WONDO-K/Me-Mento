@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: me-mento-backend
+
+server:
+  port: 8080
